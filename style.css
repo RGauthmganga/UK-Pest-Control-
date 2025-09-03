@@ -1,0 +1,340 @@
+body {
+    font-family: 'Outfit', sans-serif;
+    color: #0C5C3E;
+    font-weight: 500;
+    font-size: 20px;
+    margin: 0; /* Added reset */
+    padding: 0;
+    box-sizing: border-box; /* Added for consistent sizing */
+    
+    /* gradient */         background-image:url('../images/gradientupward.png'),
+    url('../images/gradientright.png');
+    background-size: contain,
+    contain;
+    background-position: 20% 0%,
+    10% 20%; 
+    background-repeat: no-repeat,
+    no-repeat;
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 50px;
+    flex-wrap: nowrap;
+}
+
+header h1 {
+    font-size: 20px;
+}
+
+/* Navigation */
+nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 74px; /* Simplified from 74px for even spacing */
+}
+
+nav a {
+    text-decoration: none;
+    color: #0C5C3E;
+    font-weight: 500;
+    font-size: 20px;
+    display: block;
+    transition: transform 0.3s ease, color 0.3s ease; /* Added for smooth hover animation */
+}
+
+nav a:hover {
+    color: #333333; /* Added hover for UX */
+    transform: scale(1.1); /* Enlarges the item by 10% on hover */
+}
+
+/* Sections */
+#hero, #about, #service, #why {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 50px;
+    flex-wrap: wrap;
+}
+#about{
+    font-weight: 700;
+    font-size: 65px ;
+}
+
+/* Reverse sections */
+#about, #why {
+    flex-direction: row-reverse;
+}
+
+/* Side by side */
+#hero .txt, #hero figure, 
+#about .txt, #about figure,
+#service .txt, #service figure, 
+#why .txt, #why figure {
+    flex: 1;
+}
+
+/* Image sizing */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Hero and section styles */
+.sectionhead {
+    font-weight: 600;
+    font-size: 77px;
+    letter-spacing: 0.5px;
+    margin: 0 0 20px 0;
+    color: #0C5C3E;
+}
+
+.sectionsub {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 25px;
+    letter-spacing: 0.5px;
+    margin: 0 0 30px 0;
+    color: #4A4A4A;
+}
+
+.but, .herobut {
+    font-weight: 600;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+    background-color: #0C5C3E;
+    color: #ffffff;
+    border: 2px solid #0C5C3E;
+    padding: 12px 32px;
+    border-radius: 180px;
+    cursor: pointer;
+    margin-right: 10px; /* Added for side-by-side buttons */
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.herobut {
+    background-color: #ffffff;
+    color: #0C5C3E;
+}
+
+.but:hover, .herobut:hover {
+    opacity: 0.8; /* Added hover for UX */
+    transform: scale(1.1);
+}
+
+/* Span */
+span {
+    display: block;
+    line-height: 1.5;
+    color: #808080;
+    font-size: 65px;
+    font-weight: 500;
+}
+
+/* Boxes */
+#space {
+    padding: 60px 50px;
+}
+
+.boxes {
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+    line-height: 24px;
+    gap: 5px;
+    margin-bottom: 30px;
+}
+
+.box1, .box2, .box3 {
+    flex: 1;
+    height: 250px;
+    display: flex; /* Added to center content */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.box1 {
+    background-color: #E5E5E5;
+}
+
+.box2 {
+    background-color: #E6F2FF;
+}
+
+.box3 {
+    background-color: #FFF3E0;
+}
+
+.box1:hover, .box2:hover, .box3:hover {
+    transform: scale(1.05); /* Enlarges slightly on hover */
+}
+
+.boxes i {
+    font-size: 50px; /* Added for visibility */
+    margin-bottom: 10px;
+}
+
+.boxes p {
+    font-weight: 600;
+}
+
+.quotes{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: #ffffff;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
+    gap: 5px;
+    background-image: linear-gradient(to right, #3f7678, #92EEAF) ;
+    height: 300px;
+    border-radius: 70px;
+    margin: 50px;
+    margin-top:0;
+}
+#thequote{
+    font-size:54px;
+    text-align: left;
+    margin :0;
+}
+#auther{
+    position: absolute;
+    bottom:15px;
+    right:20px;
+    font-size:20px;
+    text-align: left;
+    justify-content: bottom;
+}
+
+/* Footer */
+.custom-footer {
+    padding: 40px 50px;
+}
+
+.footer-header {
+    font-weight: bold;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 30px; /* Increased for better spacing */
+}
+
+.footer-columns {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around; /* Changed to space-around for better organization */
+    gap: 40px; /* Increased gap for clarity */
+}
+
+.column {
+    flex: 1;
+    min-width: 200px;
+    text-align: left;
+    padding: 10px; /* Added padding for organization */
+}
+
+/* Heading */
+.heading {
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 15px; /* Consistent spacing */
+}
+
+/* List under heading */
+.col {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.col li {
+    margin-bottom: 10px; /* Increased for better readability */
+}
+
+.col li a{
+    text-decoration: none; /* Removes the underline */
+    color: inherit; /* Inherits the color from the parent element (e.g., matches body color #0C5C3E) */
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+.col li a:hover{
+    color: #333333;
+    transform: scale(1.1.5);
+}
+
+/* Social pills container */
+.social-pills {
+    display: flex;
+    flex-direction: row;
+    gap: 10px; /* Side-by-side with gap */
+    align-items: center; /* Vertical alignment */
+    margin-bottom: 10px; /* Space before location button */
+}
+
+/* Location button container */
+.location-button {
+    display: flex;
+    justify-content: flex-start;
+}
+
+/* Pills and button */
+.pill, .b {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    color: #0C5C3E;
+    border: 2px solid #0C5C3E;
+    padding: 12px 32px;
+    border-radius: 180px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: -0.5px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.pill:hover, .b:hover {
+    background-color: #0C5C3E;
+    color: #ffffff;
+    transform: scale(1.1);
+}
+
+/* Icons */
+.fa-facebook {
+    color: #0866FF;
+    font-size: 30px;
+}
+
+.fa-square-instagram {
+    color: #FF0069;
+    font-size: 30px;
+}
+
+.fa-location-dot {
+    font-size: 30px;
+    margin-right: 5px; /* Added for icon-text spacing in button */
+}
+
+
+/* Copyright */
+#copyright{
+  text-align: center;
+  padding: 15px;
+  background-color: #0C5C3E; /* your theme color */
+  color: #ffffff;
+  font-size: 14px;
+  margin-top: 30px; /* push it away from content */
+}
