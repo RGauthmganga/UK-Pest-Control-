@@ -10,6 +10,349 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
 </head>
+
+    <style>
+        /* =========================
+   Global Styles
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+.sectionhead {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.sectionhead span {
+    color: #2e7d32;
+}
+
+.sectionsub {
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.but, .herobut {
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.but {
+    background: #2e7d32;
+    color: #fff;
+}
+
+.but:hover {
+    background: #1b5e20;
+}
+
+.herobut {
+    background: transparent;
+    border: 2px solid #2e7d32;
+    color: #2e7d32;
+    margin-left: 10px;
+}
+
+.herobut:hover {
+    background: #2e7d32;
+    color: #fff;
+}
+
+/* =========================
+   Header
+========================= */
+
+header {
+    background: #ffffff;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: #2e7d32;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #2e7d32;
+}
+
+/* =========================
+   Hero Section
+========================= */
+
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #e8f5e9;
+    flex-wrap: wrap;
+}
+
+#hero .txt {
+    flex: 1;
+    min-width: 300px;
+}
+
+#hero figure {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* =========================
+   About, Service, Why
+========================= */
+
+#about, #service, #why {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#about .txt,
+#service .txt,
+#why .txt {
+    flex: 1;
+    min-width: 300px;
+}
+
+#about figure,
+#service figure,
+#why figure {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Alternate background */
+#service {
+    background: #f1f8f4;
+}
+
+#why {
+    background: #e8f5e9;
+}
+
+/* =========================
+   Boxes Section
+========================= */
+
+#space {
+    background: #ffffff;
+    padding: 60px 10%;
+}
+
+.boxes {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.boxes div {
+    flex: 1;
+    padding: 30px;
+    background: #f1f8f4;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.boxes div:hover {
+    transform: translateY(-5px);
+    background: #dcedc8;
+}
+
+.boxes i {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #2e7d32;
+}
+
+/* =========================
+   Quote Section
+========================= */
+
+.quotes {
+    background: #2e7d32;
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#thequote {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+#auther {
+    font-style: italic;
+    font-size: 1rem;
+}
+
+/* =========================
+   Footer
+========================= */
+
+.custom-footer {
+    background: #1b5e20;
+    color: #fff;
+    padding: 50px 10%;
+}
+
+.footer-header {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.column .heading {
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.col {
+    list-style: none;
+}
+
+.col li {
+    margin-bottom: 10px;
+}
+
+.col a {
+    text-decoration: none;
+    color: #ddd;
+    transition: 0.3s;
+}
+
+.col a:hover {
+    color: #fff;
+}
+
+.social-pills {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.pill {
+    background: #2e7d32;
+    padding: 10px 15px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.pill:hover {
+    background: #4caf50;
+}
+
+.location-button .b {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background: #4caf50;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.location-button .b:hover {
+    background: #66bb6a;
+}
+
+/* Copyright */
+
+#copyright {
+    background: #144d17;
+    text-align: center;
+    padding: 15px;
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    #hero, #about, #service, #why {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .boxes {
+        flex-direction: column;
+    }
+
+    .footer-columns {
+        flex-direction: column;
+    }
+}
+    </style>
+
+    
 <body>
     <!-- Heading section -->
     <header>
